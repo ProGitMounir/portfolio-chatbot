@@ -1,0 +1,158 @@
+[
+  {
+    "name": "greeting",
+    "intentId": "greeting",
+    "userDefined": true,
+    "apiTrigger": false,
+    "speechResponse": "Bonjour ! Je suis le chatbot portfolio d'Amine Mounir, développeur fullstack. Je peux vous parler de mes compétences, de mes projets, ou discuter d'une collaboration !",
+    "parameters": [],
+    "labeledSentences": [
+      {
+        "data": [
+          "Bonjour",
+          "Salut",
+          "Hello",
+          "Coucou",
+          "Bonsoir",
+          "Hi",
+          "Hey",
+          "Bonsoir !",
+          "Salut, comment ça va ?"
+        ]
+      }
+    ],
+    "trainingData": []
+  },
+  {
+    "name": "about_me",
+    "intentId": "about_me",
+    "userDefined": true,
+    "apiTrigger": false,
+    "speechResponse": "Je suis Amine Mounir, développeur fullstack spécialisé en Python et JavaScript. Je crée des APIs robustes, des applications web modernes et des chatbots intelligents. Passionné par l'IA et l'automatisation !",
+    "parameters": [],
+    "labeledSentences": [
+      {
+        "data": [
+          "Qui es-tu ?",
+          "Tu fais quoi ?",
+          "Parle-moi de toi",
+          "Qui est Amine ?",
+          "C'est quoi ce chatbot ?",
+          "Présente-toi",
+          "Qui êtes-vous ?",
+          "Tu es qui ?",
+          "Tell me about yourself"
+        ]
+      }
+    ],
+    "trainingData": []
+  },
+  {
+    "name": "skills",
+    "intentId": "skills",
+    "userDefined": true,
+    "apiTrigger": false,
+    "speechResponse": "Mes compétences principales : Python (FastAPI, Django), JavaScript (React, Node.js), MongoDB, PostgreSQL, Docker, et intégration IA/ML. Je maîtrise aussi Git, les APIs REST et le déploiement cloud. Tu veux en savoir plus ?",
+    "parameters": [],
+    "labeledSentences": [
+      {
+        "data": [
+          "Tes compétences ?",
+          "Tu sais faire quoi ?",
+          "Quelles sont tes technologies ?",
+          "Stack technique ?",
+          "Langages de programmation ?",
+          "Quelles sont tes compétences techniques ?",
+          "Tu travailles avec quoi ?",
+          "Tes skills ?",
+          "What are your skills?"
+        ]
+      }
+    ],
+    "trainingData": []
+  },
+  {
+    "name": "projects",
+    "intentId": "projects",
+    "userDefined": true,
+    "apiTrigger": false,
+    "speechResponse": "J'ai réalisé plusieurs projets : ce chatbot portfolio IA, des APIs RESTful scalables, des dashboards React, et des systèmes d'automatisation. Consultez mon GitHub pour voir le code ! Intéressé par une collaboration ?",
+    "parameters": [],
+    "labeledSentences": [
+      {
+        "data": [
+          "Tes projets ?",
+          "Montre ton portfolio",
+          "Qu'est-ce que tu as réalisé ?",
+          "Exemples de travaux",
+          "Que as-tu développé ?",
+          "Voir tes réalisations",
+          "Portfolio",
+          "What projects have you done?",
+          "Montre-moi ce que tu as fait"
+        ]
+      }
+    ],
+    "trainingData": []
+  },
+  {
+    "name": "hire_me",
+    "intentId": "hire_me",
+    "userDefined": true,
+    "apiTrigger": true,
+    "speechResponse": "Parfait ! Amine a été notifié et vous contactera rapidement. Merci pour votre intérêt !",
+    "parameters": [
+      {
+        "name": "type_projet",
+        "required": true,
+        "type": "free_text",
+        "prompt": "Quel type de projet avez-vous en tête ? (site web, application mobile, API, chatbot, autre ?)"
+      },
+      {
+        "name": "budget",
+        "required": true,
+        "type": "free_text",
+        "prompt": "Quel est votre budget approximatif ?"
+      },
+      {
+        "name": "deadline",
+        "required": true,
+        "type": "free_text",
+        "prompt": "Quel est votre délai souhaité ?"
+      },
+      {
+        "name": "contact",
+        "required": true,
+        "type": "free_text",
+        "prompt": "Comment puis-je vous contacter ? (email ou numéro de téléphone)"
+      }
+    ],
+    "labeledSentences": [
+      {
+        "data": [
+          "J'ai un projet",
+          "Je veux travailler avec toi",
+          "Tu es disponible ?",
+          "Combien tu prends ?",
+          "J'aimerais te recruter",
+          "On peut collaborer ?",
+          "Je cherche un développeur",
+          "J'ai besoin d'aide sur un projet",
+          "Je veux te contacter",
+          "I have a project for you"
+        ]
+      }
+    ],
+    "trainingData": []
+  },
+  {
+    "name": "default_fallback",
+    "intentId": "default_fallback",
+    "userDefined": false,
+    "apiTrigger": false,
+    "speechResponse": "Je n'ai pas bien compris. Vous pouvez me demander mes compétences, mes projets, ou me parler d'une collaboration !",
+    "parameters": [],
+    "labeledSentences": [],
+    "trainingData": []
+  }
+]

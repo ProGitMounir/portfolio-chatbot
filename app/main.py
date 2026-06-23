@@ -16,6 +16,7 @@ from app.admin.chatlogs.routes import router as chatlogs_router
 
 from app.bot.channels.rest.routes import router as rest_router
 from app.bot.channels.facebook.routes import router as facebook_router
+from app.bot.channels.telegram.routes import router as telegram_router
 
 
 @asynccontextmanager
@@ -64,6 +65,7 @@ app.include_router(admin_router)
 bot_router = APIRouter(prefix="/bots/channels", tags=["channels"])
 bot_router.include_router(rest_router, tags=["rest"])
 bot_router.include_router(facebook_router, tags=["facebook"])
+bot_router.include_router(telegram_router, tags=["telegram"])
 
 
 app.include_router(bot_router)

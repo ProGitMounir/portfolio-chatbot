@@ -1,3 +1,4 @@
+from typing import List
 from fastapi import APIRouter
 from app.admin.intents import store
 from app.admin.intents.schemas import Intent
@@ -39,3 +40,10 @@ async def delete_intent(intent_id: str):
     """Delete an intent"""
     await store.delete_intent(intent_id)
     return {"status": "success"}
+
+
+@router.post("/bulk")
+async def bulk_import(intents: List[dict]):
+    """Upsert multiple intents at once (keyed by name)"""
+    created = await store.bulk_import_intents(intents)
+    return {"created": len(created), "ids": created}
